@@ -84,7 +84,7 @@ button {
     cursor: pointer;
 }
 
-.product {
+.products {
     display: flex;
     gap: 16px;
     justify-content: center;
