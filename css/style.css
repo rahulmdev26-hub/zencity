@@ -7,14 +7,25 @@ body {
 }
 
 header {
-    background-color:#14532d;
-    text-color:white;
+    background-color: #14532d;
+    color: white;
     padding: 20px;
     text-align: center;
 }
 
 header a {
     color: white;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
 }
 
 h1 {
@@ -43,7 +54,7 @@ th {
     color: white;
 }
 
-selection {
+section {
     background-color: white;
     padding: 16px;
     margin: 20px 0;
@@ -56,17 +67,17 @@ footer {
     padding: 20px;
 }
 
-form{
-    input[type="text"], input[type="email"], textarea {
-        width: 100%;
-        padding: 10px;
-        margin: 8px 0 16px ;
-    }
-    button[type="submit"] {
-        background-color:#14532d;
-        color: white;
-        padding: 10px 20px;
-        border: none;
-        cursor: pointer;
-    }
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #14532d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
 }
