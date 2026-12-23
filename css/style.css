@@ -18,13 +18,15 @@ header a {
 }
 
 nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
     list-style: none;
     padding: 0;
     margin: 12px 0 0;
 }
 
 nav li {
-    display: inline-block;
     margin: 0 10px;
 }
 
@@ -80,4 +82,26 @@ button {
     padding: 10px 20px;
     border: none;
     cursor: pointer;
+}
+
+.product {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.product-card {
+    background-color:white;
+    border: 1px solid #dddddd;
+    padding: 16px;
+    width: 200px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+product-card h3 {
+    color: #14532d;
+    margin: 0 0 8px;
 }
