@@ -27,7 +27,7 @@ nav ul {
 }
 
 nav li {
-    margin: 0 10px;
+    gap: 20px;
 }
 
 h1 {
@@ -85,10 +85,9 @@ button {
 }
 
 .products {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 16px;
-    justify-content: center;
-    flex-wrap: wrap;
     margin-top: 20px;
 }
 
@@ -96,12 +95,11 @@ button {
     background-color:white;
     border: 1px solid #dddddd;
     padding: 16px;
-    width: 200px;
     text-align: center;
     box-sizing: border-box;
 }
 
-product-card h3 {
+.product-card h3 {
     color: #14532d;
     margin: 0 0 8px;
 }
