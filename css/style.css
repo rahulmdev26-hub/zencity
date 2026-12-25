@@ -26,9 +26,6 @@ nav ul {
     margin: 12px 0 0;
 }
 
-nav li {
-    gap: 20px;
-}
 
 h1 {
     font-size: 40px;
@@ -102,4 +99,30 @@ button {
 .product-card h3 {
     color: #14532d;
     margin: 0 0 8px;
+}
+
+.table-box {
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    header {
+        padding: 14px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
 }
