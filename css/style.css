@@ -1,128 +1,147 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f7f7f2;
-    color: #222222;
-    margin: 0;
-    padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f2;
+  color: #222222;
+  margin: 0;
+  padding: 20px;
 }
 
 header {
-    background-color: #14532d;
-    color: white;
-    padding: 20px;
-    text-align: center;
+  background-color: #14532d;
+  color: white;
+  padding: 20px;
+  text-align: center;
 }
 
 header a {
-    color: white;
+  color: white;
 }
 
 nav ul {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    list-style: none;
-    padding: 0;
-    margin: 12px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
 }
 
-
 h1 {
-    font-size: 40px;
-    margin: 0;
+  font-size: 40px;
+  margin: 0;
 }
 
 h2 {
-    color: #14532d;
-    margin-top: 32px;
+  color: #14532d;
+  margin-top: 32px;
 }
 
 table {
-    width: 100%;
-    border-collapse: collapse;
+  width: 100%;
+  border-collapse: collapse;
 }
 
-th, td {
-    border: 1px solid #cccccc;
-    padding: 10px;
-    text-align: left;
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: left;
 }
 
 th {
-    background-color: #14532d;
-    color: white;
+  background-color: #14532d;
+  color: white;
 }
 
 section {
-    background-color: white;
-    padding: 16px;
-    margin: 20px 0;
-    border: 1px solid #dddddd;
+  background-color: white;
+  padding: 16px;
+  margin: 20px 0;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  transition: background-color 0.2s;
 }
 
 footer {
-    text-align: center;
-    color:#555555;
-    padding: 20px;
+  text-align: center;
+  color: #555555;
+  padding: 20px;
 }
 
-input, textarea {
-    width: 100%;
-    padding: 10px;
-    margin: 8px 0 16px;
-    box-sizing: border-box;
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  box-sizing: border-box;
 }
 
 button {
-    background-color: #14532d;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    cursor: pointer;
+  background-color: #14532d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0e3d21;
 }
 
 .products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-    margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
 }
 
 .product-card {
-    background-color:white;
-    border: 1px solid #dddddd;
-    padding: 16px;
-    text-align: center;
-    box-sizing: border-box;
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 16px;
+  text-align: center;
+  box-sizing: border-box;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
 .product-card h3 {
-    color: #14532d;
-    margin: 0 0 8px;
+  color: #14532d;
+  margin: 0 0 8px;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .table-box {
-    overflow-x: auto;
+  overflow-x: auto;
 }
 
 @media (max-width: 600px) {
-    body {
-        padding: 10px;
-    }
+  body {
+    padding: 10px;
+  }
 
-    h1 {
-        font-size: 28px;
-    }
+  h1 {
+    font-size: 28px;
+  }
 
-    header {
-        padding: 14px;
-    }
+  header {
+    padding: 14px;
+  }
 
-    section {
-        padding: 12px;
-    }
+  section {
+    padding: 12px;
+  }
 
-    .products {
-        grid-template-columns: 1fr;
-    }
+  .products {
+    grid-template-columns: 1fr;
+  }
 }
