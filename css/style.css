@@ -140,6 +140,11 @@ main, footer {
     margin: 0 auto;
 }
 
+#offer-text {
+    font-weight: bold;
+    color: var(--green);
+}
+
 @media (max-width: 600px) {
   body {
     padding: 10px;
