@@ -145,6 +145,17 @@ main, footer {
     color: var(--green);
 }
 
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.filter-btn.active {
+    background-color: var(--green-dark);
+}
+
 @media (max-width: 600px) {
   body {
     padding: 10px;

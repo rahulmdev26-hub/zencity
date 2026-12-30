@@ -25,10 +25,10 @@ const products = [
     { name: "Sports Cap", category: "Accessories", price: 299, condition: "Good" },
 ];
 
-function renderProducts() {
+function renderProducts(list) { 
     const container = document.querySelector(".products");
 
-    container.innerHTML = products.map(function (product) {
+    container.innerHTML = list.map(function (product) {
          return `
             <div class="product-card">
                 <h3>${product.name}</h3>
@@ -39,4 +39,24 @@ function renderProducts() {
         }).join("");
 }
 
-renderProducts();
+renderProducts(products);
+
+document.querySelectorAll(".filter-btn").forEach(function (button) {
+    button.addEventListener("click", function () {
+        document.querySelectorAll(".filter-btn").forEach(function (btn) {
+            btn.classList.remove("active");
+        });
+        button.classList.add("active");
+
+        const category = button.dataset.category;
+
+        if (category === "All") {
+            renderProducts(products);
+        } else {
+            const filtered = products.filter(function (product) {
+                return product.category === category;
+            });
+            renderProducts(filtered);
+        }
+    });
+});
