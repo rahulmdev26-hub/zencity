@@ -156,6 +156,10 @@ main, footer {
     background-color: var(--green-dark);
 }
 
+#search-input {
+    margin: 16px 0 4px;
+}
+
 @media (max-width: 600px) {
   body {
     padding: 10px;
