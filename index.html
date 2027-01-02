@@ -63,18 +63,27 @@
       <section>
         <button id="offer-btn">Show today's offer</button>
         <p id="offer-text"></p>
-        <input type="text" id="search-input" placeholder="Search products...">
+        <input type="text" id="search-input" placeholder="Search products..." />
+        <label for="sort-select">Sort by:</label>  
+        <select id="sort-select">
+          <option value="default">Default</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
         <div class="filter-buttons">
-        <button class="filter-btn active" data-category="All">All</button>
-        <button class="filter-btn" data-category="Men's Clothing">Men's</button>
-        <button class="filter-btn" data-category="Women's Clothing">
-          Women's
-        </button>
-        <button class="filter-btn" data-category="Accessories">
-          Accessories
-        </button>
-        <button class="filter-btn" data-category="Footwear">Footwear</button>
-      </div>
+          <button class="filter-btn active" data-category="All">All</button>
+          <button class="filter-btn" data-category="Men's Clothing">
+            Men's
+          </button>
+          <button class="filter-btn" data-category="Women's Clothing">
+            Women's
+          </button>
+          <button class="filter-btn" data-category="Accessories">
+            Accessories
+          </button>
+          <button class="filter-btn" data-category="Footwear">Footwear</button>
+        </div>
         <div class="products"></div>
       </section>
       <section>

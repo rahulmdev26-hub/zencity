@@ -85,6 +85,7 @@ renderProducts(products);
 
 let currentCategory = "All";
 let searchText = "";
+let currentSort = "default";
 
 function applyFilters() {
   const filtered = products.filter(function (product) {
@@ -93,7 +94,23 @@ function applyFilters() {
     const matchesSearch = product.name.toLowerCase().includes(searchText);
     return matchesCategory && matchesSearch;
   });
-  renderProducts(filtered);
+  const sorted = [...filtered];
+
+  if (currentSort === "price-low") {
+    sorted.sort(function (a, b) {
+      return a.price - b.price;
+    });
+  } else if (currentSort === "price-high") {
+    sorted.sort(function (a, b) {
+      return b.price - a.price;
+    });
+  } else if (currentSort === "name") {
+    sorted.sort(function (a, b) {
+      return a.name.localeCompare(b.name);
+    });
+  }
+
+  renderProducts(sorted); 
 }
 
 document.querySelectorAll(".filter-btn").forEach(function (button) {
@@ -111,4 +128,10 @@ const searchInput = document.getElementById("search-input");
 searchInput.addEventListener("input", function () {
   searchText = searchInput.value.toLowerCase().trim();
   applyFilters();
+});
+
+const sortSelect = document.getElementById("sort-select");
+sortSelect.addEventListener("change", function () {
+    currentSort = sortSelect.value;
+    applyFilters();
 });
